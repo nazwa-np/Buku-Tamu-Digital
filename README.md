@@ -9,7 +9,7 @@ This is a Laravel-based project containing a complete web application structure,
 - **Backend:** PHP, Laravel Framework  
 - **Frontend:** CSS
 - **Database:** MySQL 
-- **Editor:** Visual Studio Code or PHPStorm  
+- **Editor:** Visual Studio Code 
 - **Version Control:** Git
   
 ---
