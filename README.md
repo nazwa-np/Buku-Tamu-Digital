@@ -1,4 +1,4 @@
-# Laravel Project – [Project Name]
+# Buku Tamu Digital
 
 📄 **Description**  
 This is a Laravel-based project containing a complete web application structure, including configuration, routing, database, and public views. The project is ready to be further developed according to your application needs.
